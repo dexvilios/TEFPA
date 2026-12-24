@@ -1,3 +1,4 @@
 https://raw.githubusercontent.com/vpnineh/config/e7cd85efed5c39405023c5c49cea062f3df250b7/sub/countries/IR.txt
 https://raw.githubusercontent.com/Argh73/V2Ray-Vault/4b340b3ea9147e3b19656e4b2253d211cf4482a8/data/sub/countries/IR.txt
 https://raw.githubusercontent.com/217CnoC/configs-collector-v2ray/246532d7fdbd2dabd258339aec52596587421ce1/sub/countries/IR.txt
+https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/refs/heads/main/proxies/all/data.txt
