@@ -1,5 +1,3 @@
-https://raw.githubusercontent.com/yamyamproxyy/Yamyamproxy/refs/heads/main/data/all.txt
-https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_chs.txt
-https://raw.githubusercontent.com/EEvanescence/4Diana/refs/heads/main/By-protocol/hy2.txt
-https://raw.githubusercontent.com/rusingineer/NSP/refs/heads/main/clean/hysteria2.txt
-https://raw.githubusercontent.com/10ium/VpnClashFaCollector/refs/heads/main/sub/all/hysteria2.txt
+https://raw.githubusercontent.com/vpnineh/config/e7cd85efed5c39405023c5c49cea062f3df250b7/sub/countries/IR.txt
+https://raw.githubusercontent.com/Argh73/V2Ray-Vault/4b340b3ea9147e3b19656e4b2253d211cf4482a8/data/sub/countries/IR.txt
+https://raw.githubusercontent.com/217CnoC/configs-collector-v2ray/246532d7fdbd2dabd258339aec52596587421ce1/sub/countries/IR.txt
