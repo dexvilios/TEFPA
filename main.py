@@ -18,7 +18,7 @@ BRAND_NAME = "FTTH"
 
 # دیتاسنترهای انتخابی: اسم یا شماره ASN (مثل 24940 یا AS24940)، با خط تیره از هم جدا کن
 CUSTOM_DC_FILE = "sub/custom-dc"
-CUSTOM_DC = "12880-24631-respina"
+CUSTOM_DC = "hetzner"
 # کشورهای انتخابی: کد دو حرفی، با خط تیره از هم جدا کن
 CUSTOM_CO_FILE = "sub/custom-co"
 CUSTOM_CO = "us-de-ir"
